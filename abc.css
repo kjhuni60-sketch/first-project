@@ -1,0 +1,13 @@
+background color
+body {
+    background: url(image.jpg);
+}
+p{
+    background-image: url(image1.j)
+
+background-repeat: repeat-x;
+background-repeat: repeat-y;
+background-repeat: no-repeat;
+
+background-position: right top;
+}

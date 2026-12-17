@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width:device-width initial-scale:1.0">
+    <title>Div Container</title>
+    <style>
+        .A{
+            width: 90%;
+            height: 100%;
+            background-color: rgb(128, 128, 128);
+            border: 2px solid black;
+        }
+        #C{
+            margin-top: auto;
+            margin-bottom: auto;
+            margin-left: auto;
+            margin-right: auto;
+            padding:auto;
+            width: 600px;
+            height: 550px;
+            background-color: burlywood;
+            font-size: 18px;
+        }
+        .B{
+            margin:40px;
+            padding:10px;
+            width:600px;
+            height: 500px;
+            background-color: aquamarine;
+        }
+    </style>
+    </head>
+    <body class="A">
+        <center>
+        <form id="C">
+            <div class="B">
+                <fieldset>
+                    <label class="Name" style="background-color: grey;">Name:</label>
+                    <input for="Name" type="text">
+                    <br>
+                    <label class="Roll">Roll No.</label>
+                    <input for="Roll" type="number">
+                </fieldset>
+                <fieldset>
+                    <label class="Address">Add:</label>
+                    <textarea for="Address" rows="3" cols="10" placeholder="Enter your Address"></textarea>
+                </fieldset>
+            </div>
+        </form>
+        </center>
+    </body>
+</html>
